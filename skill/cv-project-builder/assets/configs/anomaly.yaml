@@ -1,0 +1,11 @@
+project: {name}
+task: anomaly
+seed: 0
+data:
+  format: anomaly               # root/images/good/* and root/images/<defect type>/*
+  root: data
+  images: images
+  annotations: null             # optional mask folder: <masks>/<defect type>/<image name>.png
+split: {val: 0.2, test: 0.2}    # of the good images; all defects are used for testing only
+model: {pretrained: true, allow_download: false, image_size: 256}
+eval: {threshold_rule: max_fpr, threshold_target: 0.02}   # accepted share of good parts that raise an alarm

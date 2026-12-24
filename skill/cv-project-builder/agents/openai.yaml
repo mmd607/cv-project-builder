@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Project Builder"
+  short_description: "Topic + dataset to a trained, evaluated vision model"
+  default_prompt: "Use $cv-project-builder to build a computer vision project. Interview me first."

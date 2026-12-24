@@ -1,0 +1,25 @@
+project: {name}
+task: tracking
+seed: 0
+data:
+  format: coco                  # labelled frames for the detector; null when model.coco_classes is used
+  root: data
+  images: frames
+  annotations: annotations.json
+  classes: []
+  group_regex: null             # e.g. '(video\d+)/' : frames of one video stay in one split
+split: {val: 0.15, test: 0.15}
+model:
+  name: fasterrcnn_mobilenet
+  pretrained: true
+  allow_download: false
+  image_size: 640
+  coco_classes: []              # e.g. [car, truck, bus]: use the COCO detector as it is, no training
+train: {epochs: 15, batch_size: 8, lr: 0.0003, patience: 5}
+track:
+  video: null                   # path of the video to track
+  ground_truth: null            # csv frame,id,x,y,w,h[,class], frames from 1; needed to measure quality
+  lines: []                     # e.g. [[[320, 0], [320, 480]]]: counting lines in pixels of the video
+  high: 0.5                     # a detection needs this score to start a track
+  low: 0.1                      # weaker ones may only continue a track
+  max_age: 30                   # frames an object may be hidden

@@ -1,0 +1,16 @@
+project: {name}
+task: classification
+seed: 0
+medical: false                  # true adds the "not for diagnosis" note to the results
+data:
+  format: folder                # folder: root/<class>/*.jpg   |   csv: columns image,label[,group]
+  root: data
+  classes: []                   # empty = folder names in alphabetical order
+  group_regex: null             # e.g. '(patient\d+)_' : images of one patient/part stay in one split
+split: {val: 0.15, test: 0.15}
+model: {name: resnet18, pretrained: true, allow_download: false, image_size: 224}
+train: {epochs: 20, batch_size: 32, lr: 0.0003, patience: 6, hflip: true, vflip: false}
+eval:
+  positive_class: null          # two classes only: the class you must not miss
+  threshold_rule: f1            # f1 | max_fpr | min_recall (the last two need threshold_target)
+  threshold_target: null

@@ -1,0 +1,8 @@
+{
+  "trained": true,
+  "memory_patches": 20000,
+  "good_training_images": 900,
+  "threshold": 3.220712661743164,
+  "threshold_from_good_images": 300,
+  "pretrained_features": true
+}

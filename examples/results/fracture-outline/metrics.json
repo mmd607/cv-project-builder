@@ -1,0 +1,20 @@
+{
+  "test_images": 108,
+  "test_groups": 30,
+  "dice_per_class": {
+    "fractured": 0.43358729649530836
+  },
+  "iou_per_class": {
+    "fractured": 0.27680271969526304
+  },
+  "mean_dice": 0.43358729649530836,
+  "mean_dice_ci95": [
+    0.20986889596776562,
+    0.6657016167413612
+  ],
+  "median_dice_of_images_with_foreground": 0.45606247705503455,
+  "images_with_foreground": 108,
+  "of_those_touched_by_prediction": 75,
+  "empty_images_with_false_foreground": 0,
+  "empty_images": 0
+}

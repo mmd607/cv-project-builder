@@ -1,0 +1,38 @@
+{
+  "test_images": 605,
+  "test_groups": 56,
+  "accuracy": 0.7223140495867768,
+  "balanced_accuracy": 0.7733796981355431,
+  "macro_f1": 0.6645810232852843,
+  "always_predict_majority_accuracy": 0.8198347107438017,
+  "confusion_matrix": [
+    [
+      344,
+      152
+    ],
+    [
+      16,
+      93
+    ]
+  ],
+  "confusion_matrix_axes": "rows = true class, columns = predicted, order = Non_fractured, Fractured",
+  "accuracy_ci95": [
+    0.671190652644457,
+    0.7771641544559212
+  ],
+  "positive_class": "Fractured",
+  "threshold": 0.4254726469516754,
+  "auroc": 0.8791062444510211,
+  "average_precision": 0.7563370949307184,
+  "recall": 0.8532110091743119,
+  "specificity": 0.6935483870967742,
+  "precision": 0.3795918367346939,
+  "auroc_ci95": [
+    0.7920518563237129,
+    0.9437622442861748
+  ],
+  "recall_ci95": [
+    0.7264936755952381,
+    0.9464319792802617
+  ]
+}

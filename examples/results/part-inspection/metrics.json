@@ -1,0 +1,22 @@
+{
+  "test_images": 800,
+  "test_good": 300,
+  "test_defects": 500,
+  "threshold": 3.220712661743164,
+  "target_false_alarm_rate": 0.02,
+  "false_alarm_rate": 0.01,
+  "recall_per_defect_type": {
+    "contamination": 0.0,
+    "crack": 0.010869565217391304,
+    "hole": 0.4158415841584158,
+    "scratch": 0.019230769230769232,
+    "stain": 0.0
+  },
+  "image_auroc": 0.5812733333333333,
+  "image_auroc_ci95": [
+    0.5406773688792068,
+    0.6199134219346402
+  ],
+  "recall": 0.09,
+  "pixel_auroc": 0.751628224655714
+}

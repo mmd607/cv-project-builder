@@ -1,0 +1,12 @@
+project: fracture-outline
+task: segmentation
+medical: true
+data:
+  format: coco
+  root: path/to/FracAtlas
+  images: images/Fractured
+  annotations: Annotations/COCO JSON/COCO_fracture_masks.json
+  group_regex: 'IMG(\d{6})\d'
+split: {val: 0.15, test: 0.15, near_duplicate_distance: 10}
+model: {pretrained: true, image_size: 512}
+train: {epochs: 40, batch_size: 8, lr: 0.001, patience: 10, hflip: true, workers: 4}

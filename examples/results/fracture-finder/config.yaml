@@ -1,0 +1,15 @@
+project: fracture-finder
+task: detection
+medical: true
+data:
+  format: yolo
+  root: path/to/FracAtlas
+  images: images
+  annotations: Annotations/YOLO
+  classes: [fractured]
+  group_regex: 'IMG(\d{6})\d'
+  # two files present in both class folders (the csv says fractured), and 59 truncated files
+  exclude: [Non_fractured/IMG0003375.jpg, Non_fractured/IMG0003376.jpg, Non_fractured/IMG0004028.jpg, Non_fractured/IMG0004029.jpg, Non_fractured/IMG0004036.jpg, Non_fractured/IMG0004070.jpg, Non_fractured/IMG0004073.jpg, Non_fractured/IMG0004076.jpg, Non_fractured/IMG0004079.jpg, Non_fractured/IMG0004084.jpg, Non_fractured/IMG0004092.jpg, Non_fractured/IMG0004098.jpg, Non_fractured/IMG0004100.jpg, Non_fractured/IMG0004109.jpg, Non_fractured/IMG0004119.jpg, Non_fractured/IMG0004120.jpg, Non_fractured/IMG0004121.jpg, Non_fractured/IMG0004122.jpg, Non_fractured/IMG0004123.jpg, Non_fractured/IMG0004129.jpg, Non_fractured/IMG0004130.jpg, Non_fractured/IMG0004134.jpg, Non_fractured/IMG0004142.jpg, Non_fractured/IMG0004143.jpg, Non_fractured/IMG0004145.jpg, Non_fractured/IMG0004148.jpg, Non_fractured/IMG0004149.jpg, Non_fractured/IMG0004154.jpg, Non_fractured/IMG0004155.jpg, Non_fractured/IMG0004159.jpg, Non_fractured/IMG0004169.jpg, Non_fractured/IMG0004170.jpg, Non_fractured/IMG0004173.jpg, Non_fractured/IMG0004174.jpg, Non_fractured/IMG0004177.jpg, Non_fractured/IMG0004189.jpg, Non_fractured/IMG0004194.jpg, Non_fractured/IMG0004226.jpg, Non_fractured/IMG0004227.jpg, Non_fractured/IMG0004228.jpg, Non_fractured/IMG0004251.jpg, Non_fractured/IMG0004252.jpg, Non_fractured/IMG0004255.jpg, Non_fractured/IMG0004256.jpg, Non_fractured/IMG0004258.jpg, Non_fractured/IMG0004259.jpg, Non_fractured/IMG0004263.jpg, Non_fractured/IMG0004273.jpg, Non_fractured/IMG0004275.jpg, Non_fractured/IMG0004278.jpg, Non_fractured/IMG0004279.jpg, Non_fractured/IMG0004285.jpg, Non_fractured/IMG0004286.jpg, Non_fractured/IMG0004288.jpg, Non_fractured/IMG0004290.jpg, Non_fractured/IMG0004291.jpg, Non_fractured/IMG0004297.jpg, Non_fractured/IMG0004298.jpg, Non_fractured/IMG0004304.jpg, Non_fractured/IMG0004308.jpg, Non_fractured/IMG0004347.jpg]
+split: {val: 0.15, test: 0.15, near_duplicate_distance: 10}
+model: {name: fasterrcnn_mobilenet, pretrained: true, image_size: 800}
+train: {epochs: 15, batch_size: 8, lr: 0.0003, patience: 5, hflip: true, workers: 4}

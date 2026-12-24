@@ -1,0 +1,14 @@
+project: {name}
+task: segmentation
+seed: 0
+medical: false
+data:
+  format: masks                 # masks (image files with the same names) | coco (polygons)
+  root: data
+  images: images
+  annotations: masks
+  classes: [defect]             # mask value 1, 2, ... in this order; 0 is background
+  group_regex: null
+split: {val: 0.15, test: 0.15}
+model: {pretrained: true, allow_download: false, image_size: 384}
+train: {epochs: 40, batch_size: 8, lr: 0.001, patience: 10, hflip: true, vflip: false}

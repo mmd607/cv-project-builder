@@ -1,0 +1,58 @@
+{
+  "detection": {
+    "test_images": 30,
+    "test_groups": 3,
+    "test_boxes": 143,
+    "ap50": 1.0,
+    "ap50_ci95": [
+      1.0,
+      1.0
+    ],
+    "ap50_95": 0.9197999736084848,
+    "ap50_per_class": {
+      "washer": 1.0,
+      "bolt": 1.0
+    },
+    "score_threshold": 0.5,
+    "at_threshold_iou50": {
+      "tp": 143,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9862068965517241,
+      "recall": 1.0,
+      "f1": 0.9930555555555556,
+      "false_alarm_rate_on_empty_images": null
+    }
+  },
+  "tracking": {
+    "mota": 0.9525014599961067,
+    "idf1": 0.9750364254492472,
+    "id_switches": 12,
+    "false_positives": 259,
+    "misses": 217,
+    "true_objects": 66,
+    "predicted_tracks": 106,
+    "true_line_counts": [
+      {
+        "forward": 0,
+        "backward": 61,
+        "by_class": {
+          "bolt": 27,
+          "washer": 34
+        }
+      }
+    ],
+    "predicted_line_counts": [
+      {
+        "forward": 0,
+        "backward": 62,
+        "by_class": {
+          "bolt": 28,
+          "washer": 34
+        }
+      }
+    ],
+    "frames": 1500,
+    "frames_per_second": 29.7
+  }
+}

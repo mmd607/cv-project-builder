@@ -1,0 +1,14 @@
+project: {name}
+task: detection
+seed: 0
+medical: false
+data:
+  format: coco                  # coco (json) | yolo (txt folder, needs classes) | voc (xml folder)
+  root: data
+  images: images
+  annotations: annotations.json
+  classes: []
+  group_regex: null             # e.g. '(video\d+)/' : frames of one video stay in one split
+split: {val: 0.15, test: 0.15}
+model: {name: fasterrcnn_mobilenet, pretrained: true, allow_download: false, image_size: 640}
+train: {epochs: 20, batch_size: 8, lr: 0.0003, patience: 6, hflip: true, vflip: false}

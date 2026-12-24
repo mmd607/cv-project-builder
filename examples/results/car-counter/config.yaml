@@ -1,0 +1,5 @@
+project: car-counter
+task: tracking
+data: {format: null}
+model: {name: fasterrcnn_mobilenet, image_size: 960, coco_classes: [car, truck, bus, motorcycle]}
+track: {video: "path/to/input.mp4", lines: []}

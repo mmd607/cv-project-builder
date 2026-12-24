@@ -1,0 +1,13 @@
+{
+  "video": "input.mp4",
+  "frames": 600,
+  "tracks": 115,
+  "tracks_per_class": {
+    "car": 32,
+    "truck": 24,
+    "bus": 6,
+    "motorcycle": 53
+  },
+  "lines": [],
+  "frames_per_second": 11.4
+}

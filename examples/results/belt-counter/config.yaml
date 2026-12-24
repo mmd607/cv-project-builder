@@ -1,0 +1,10 @@
+project: belt-counter
+task: tracking
+data: {format: coco, root: data, images: frames, annotations: annotations.json, group_regex: '(clip\d+)_'}
+split: {val: 0.15, test: 0.15}
+model: {name: fasterrcnn_mobilenet, pretrained: true, image_size: 640}
+train: {epochs: 12, batch_size: 8, lr: 0.0003, patience: 5}
+track:
+  video: data/belt_test.mp4
+  ground_truth: data/belt_test_tracks.csv
+  lines: [[[560, 0], [560, 360]]]

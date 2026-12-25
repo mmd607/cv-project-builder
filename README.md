@@ -1,6 +1,13 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="CV Project Builder"></p>
+
 # CV Project Builder: a skill for Claude Code and Codex
 
 [![tests](https://github.com/mmd607/cv-project-builder/actions/workflows/tests.yml/badge.svg)](https://github.com/mmd607/cv-project-builder/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-2f7a54)
+
+[Install](#install) · [What happens](#what-happens) · [Measured results](#measured-results) · [What was and was not tested](#what-was-and-was-not-tested)
 
 Give a coding agent a topic and a dataset ("find fractures in these X-rays", "count the parts on this belt"). With this
 skill it interviews you, picks a suitable structure, says exactly what data is needed, and then builds, trains, evaluates
